@@ -105,7 +105,3 @@ java client.ChatClient
 ## 🧠 Learning Outcomes
 
 Building this project solidified my understanding of client-server architecture, the Java memory model with multithreading, thread safety when manipulating shared resources (like active user lists), and the handling of blocking I/O operations.
-
-```
-
-```
