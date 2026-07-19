@@ -1,0 +1,41 @@
+# Compiled Java class files
+*.class
+
+# Output directories (where compiled classes or builds go)
+/out/
+/bin/
+/outputs/
+
+# Log files (do not commit runtime logs)
+*.log
+/logs/
+
+# IDE Specific Files
+# ------------------
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+
+# Visual Studio Code
+.vscode/
+
+# Operating System Files
+# -----------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
